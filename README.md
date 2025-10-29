@@ -1,0 +1,2 @@
+# Statistical-Methodology-in-Medical-ML-Hypothesis-Testing-for-Model-Comparison
+Academic research project comparing Random Forest vs Logistic Regression on heart disease data. Demonstrates rigorous statistical methodology with hypothesis testing (Shapiro-Wilk, paired t-test) and 100 resampling experiments. Includes full LaTeX research paper, Python implementation, and complete analysis workflow from hypothesis to conclusion.
